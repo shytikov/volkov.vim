@@ -69,13 +69,13 @@ execute 'hi Constant guifg=' . s:white . ' guibg=NONE gui=bold ctermfg=15 ctermb
 execute 'hi String guifg=' . s:white . ' guibg=NONE gui=italic ctermfg=15 ctermbg=NONE cterm=italic'
 execute 'hi Character guifg=' . s:brightgreen . ' guibg=NONE ctermfg=10 ctermbg=NONE cterm=NONE'
 execute 'hi Number guifg=' . s:white . ' guibg=NONE gui=bold ctermfg=15 ctermbg=NONE cterm=bold'
-execute 'hi Boolean guifg=' . s:brightmagenta . ' guibg=NONE ctermfg=13 ctermbg=NONE cterm=bold'
+execute 'hi Boolean guifg=' . s:white . ' guibg=NONE gui=bold ctermfg=15 ctermbg=NONE cterm=bold'
 execute 'hi Identifier guifg=' . s:cyan . ' guibg=NONE ctermfg=14 ctermbg=NONE cterm=NONE'
 execute 'hi Function guifg=' . s:white . ' guibg=NONE gui=bold ctermfg=15 ctermbg=NONE cterm=bold'
 execute 'hi Statement guifg=' . s:yellow . ' guibg=NONE gui=NONE ctermfg=11 ctermbg=NONE cterm=NONE'
 execute 'hi Operator guifg=' . s:cyan . ' guibg=NONE ctermfg=14 ctermbg=NONE cterm=NONE'
 execute 'hi Keyword guifg=' . s:yellow . ' guibg=NONE gui=NONE ctermfg=11 ctermbg=NONE cterm=NONE'
-execute 'hi PreProc guifg=' . s:brightmagenta . ' guibg=NONE ctermfg=13 ctermbg=NONE cterm=NONE'
+execute 'hi PreProc guifg=' . s:white . ' guibg=NONE gui=bold ctermfg=15 ctermbg=NONE cterm=bold'
 execute 'hi Type guifg=' . s:brightgreen . ' guibg=NONE gui=NONE ctermfg=10 ctermbg=NONE cterm=NONE'
 execute 'hi Special guifg=' . s:brightred . ' guibg=NONE ctermfg=9 ctermbg=NONE cterm=NONE'
 execute 'hi Underlined guifg=' . s:yellow . ' guibg=NONE gui=underline ctermfg=11 ctermbg=NONE cterm=underline'
@@ -103,7 +103,7 @@ execute 'hi WildMenu guifg=' . s:black . ' guibg=' . s:yellow . ' gui=NONE cterm
 execute 'hi SpellBad guifg=NONE guibg=NONE guisp=' . s:brightred . ' gui=undercurl ctermfg=9 ctermbg=NONE cterm=underline'
 execute 'hi SpellCap guifg=NONE guibg=NONE guisp=' . s:yellow . ' gui=undercurl ctermfg=11 ctermbg=NONE cterm=underline'
 execute 'hi SpellLocal guifg=NONE guibg=NONE guisp=' . s:brightgreen . ' gui=undercurl ctermfg=10 ctermbg=NONE cterm=underline'
-execute 'hi SpellRare guifg=NONE guibg=NONE guisp=' . s:brightmagenta . ' gui=undercurl ctermfg=13 ctermbg=NONE cterm=underline'
+execute 'hi SpellRare guifg=' . s:white . ' guibg=NONE guisp=' . s:white . ' gui=undercurl,bold ctermfg=15 ctermbg=NONE cterm=underline,bold'
 
 " LSP and plugin groups.
 execute 'hi DiagnosticError guifg=' . s:brightred
