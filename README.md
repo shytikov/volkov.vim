@@ -4,6 +4,67 @@ A Vim colorscheme inspired by the blue DOS interface of Volkov Commander. It use
 
 ## Install
 
+The examples use the GitHub slug `shytikov/volkov.vim`.
+
+### vim-plug (Vim and Neovim)
+
+Add this to your `vimrc` or Neovim `init.vim`:
+
+```vim
+call plug#begin()
+Plug 'shytikov/volkov.vim'
+call plug#end()
+
+set termguicolors
+colorscheme volkov
+```
+
+Then run `:PlugInstall`.
+
+For a Neovim `init.lua`, the equivalent setup is:
+
+```lua
+vim.cmd [[
+  call plug#begin()
+  Plug 'shytikov/volkov.vim'
+  call plug#end()
+]]
+
+vim.opt.termguicolors = true
+vim.cmd.colorscheme('volkov')
+```
+
+### lazy.nvim (Neovim)
+
+Add this plugin specification to your lazy.nvim plugin list:
+
+```lua
+{
+  'shytikov/volkov.vim',
+  lazy = false,
+  priority = 1000,
+}
+```
+
+Then set the colorscheme after `require('lazy').setup(...)`:
+
+```lua
+vim.opt.termguicolors = true
+vim.cmd.colorscheme('volkov')
+```
+
+### Built-in vim.pack (Neovim 0.12+)
+
+Add this to your `init.lua`:
+
+```lua
+vim.pack.add({ 'https://github.com/shytikov/volkov.vim' })
+vim.opt.termguicolors = true
+vim.cmd.colorscheme('volkov')
+```
+
+### Manual install
+
 Copy `colors/volkov.vim` into Vim's colors directory:
 
 ```sh
@@ -22,4 +83,4 @@ colorscheme volkov
 
 ## Credits
 
-The palette is adapted from the Volkov Commander-inspired Midnight Commander skin `volkov-commander.ini`, created by ales.janda@kyblsoft.cz.
+Inspired by [kybl/midnight-commander-skins](https://github.com/kybl/midnight-commander-skins), especially its Volkov Commander skin for Midnight Commander.
