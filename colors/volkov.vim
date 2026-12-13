@@ -66,7 +66,7 @@ execute 'hi PmenuThumb guifg=' . s:yellow . ' guibg=' . s:yellow . ' ctermfg=11 
 " Syntax colors use Volkov's cyan-on-blue base with yellow, green and red accents.
 execute 'hi Comment guifg=' . s:gray . ' guibg=NONE gui=italic ctermfg=7 ctermbg=NONE cterm=italic'
 execute 'hi Constant guifg=' . s:yellow . ' guibg=NONE ctermfg=11 ctermbg=NONE cterm=NONE'
-execute 'hi String guifg=' . s:white . ' guibg=NONE ctermfg=15 ctermbg=NONE cterm=NONE'
+execute 'hi String guifg=' . s:white . ' guibg=NONE gui=italic ctermfg=15 ctermbg=NONE cterm=italic'
 execute 'hi Character guifg=' . s:brightgreen . ' guibg=NONE ctermfg=10 ctermbg=NONE cterm=NONE'
 execute 'hi Number guifg=' . s:yellow . ' guibg=NONE ctermfg=11 ctermbg=NONE cterm=NONE'
 execute 'hi Boolean guifg=' . s:brightmagenta . ' guibg=NONE ctermfg=13 ctermbg=NONE cterm=bold'
