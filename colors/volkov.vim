@@ -78,6 +78,7 @@ execute 'hi Keyword guifg=' . s:yellow . ' guibg=NONE gui=NONE ctermfg=11 ctermb
 execute 'hi PreProc guifg=' . s:white . ' guibg=NONE gui=bold ctermfg=15 ctermbg=NONE cterm=bold'
 execute 'hi Type guifg=' . s:brightgreen . ' guibg=NONE gui=NONE ctermfg=10 ctermbg=NONE cterm=NONE'
 execute 'hi Special guifg=' . s:brightred . ' guibg=NONE ctermfg=9 ctermbg=NONE cterm=NONE'
+execute 'hi Delimiter guifg=' . s:brightred . ' guibg=NONE gui=bold ctermfg=9 ctermbg=NONE cterm=bold'
 execute 'hi Underlined guifg=' . s:yellow . ' guibg=NONE gui=underline ctermfg=11 ctermbg=NONE cterm=underline'
 execute 'hi Error guifg=' . s:white . ' guibg=' . s:red . ' gui=bold ctermfg=15 ctermbg=1 cterm=bold'
 execute 'hi ErrorMsg guifg=' . s:white . ' guibg=' . s:red . ' gui=bold ctermfg=15 ctermbg=1 cterm=bold'
@@ -137,8 +138,9 @@ if has('nvim')
   hi! link @operator Operator
   hi! link @type Type
   hi! link @variable Identifier
-  hi! link @punctuation.delimiter Special
-  hi! link @punctuation.bracket Special
+  hi! link @punctuation.delimiter Delimiter
+  hi! link @punctuation.bracket Delimiter
+  hi! link @punctuation.special Delimiter
   hi! link @markup.heading Title
   hi! link @markup.strong Statement
   hi! link @markup.italic Comment
@@ -148,7 +150,7 @@ endif
 hi! link htmlTag Statement
 hi! link htmlEndTag Statement
 hi! link htmlArg Type
-hi! link markdownHeadingDelimiter Special
+hi! link markdownHeadingDelimiter Delimiter
 hi! link yamlBlockMappingKey Statement
 
 let g:terminal_ansi_colors = ['#000000', '#aa0000', '#00aa00', '#aa5500', '#0000aa', '#aa00aa', '#00aaaa', '#aaaaaa', '#555555', '#ff5555', '#55ff55', '#ffff55', '#5555ff', '#ff55ff', '#55ffff', '#ffffff']
