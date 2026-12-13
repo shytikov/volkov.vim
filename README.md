@@ -1,16 +1,14 @@
 # volkov.vim 🐺
 
-A Vim colorscheme inspired by the blue DOS interface of Volkov Commander. It uses a classic 16-color palette with true-color support and syntax highlighting for Vim's standard groups, diagnostics, and common Neovim Tree-sitter groups.
+A colorscheme for Vim and Neovim inspired by Volkov Commander. It pairs a deep blue background with teal accents and includes highlights for diagnostics and common Tree-sitter groups.
 
 ## Why I made it
 
-I know a bright blue background can look dated, especially if you didn't grow up with a PC in the 1980s. Norton Commander and the Borland Turbo IDEs were vivid enough to make our CRT phosphors glow; back then, ergonomics weren't what I was thinking about. But Volkov Commander's particular balance of blue and teal remains the most comfortable choice for my eyes.
+Bright blue editor backgrounds can look dated now. I remember Norton Commander and the Borland Turbo IDEs lighting up our CRTs. I never gave much thought to ergonomics back then. Of all those old palettes, Volkov Commander's shades of blue and teal still feel the most comfortable to my eyes.
 
-I found a Volkov skin for Midnight Commander after its default colors had made it hard for me to enjoy using. With that skin, MC stopped bothering my eyes, and I could use it again. Later I brought the same palette to Vim, keeping syntax highlighting restrained so the code doesn't become another wall of bright colors. I'm still refining it, and I hope it works for someone else too.
+Midnight Commander's default colors bothered me enough that I stopped using it. Then I found a Volkov skin, and MC felt comfortable to use again. I brought those colors to Vim and kept the syntax highlighting simple. I'm still tweaking it, and I hope it feels as good to use for someone else as it does for me.
 
 ## Install
-
-The examples use the GitHub slug `shytikov/volkov.vim`.
 
 ### vim-plug (Vim and Neovim)
 
@@ -89,15 +87,13 @@ colorscheme volkov
 
 ## Credits
 
-Inspired by [kybl/midnight-commander-skins](https://github.com/kybl/midnight-commander-skins), especially its Volkov Commander skin for Midnight Commander.
+The palette comes from the Volkov Commander skin in [kybl/midnight-commander-skins](https://github.com/kybl/midnight-commander-skins).
 
 ## Similar themes
-
-These Vim themes draw on neighboring DOS-era palettes and interfaces:
 
 - [Modern Borland](https://github.com/letorbi/vim-colors-modern-borland) recreates the Turbo Pascal and Turbo C++ IDEs, with classic and modern styles.
 - [borlandp.vim](https://github.com/caglartoklu/borlandp.vim) is another Vim theme based on the classic Borland IDEs.
 - [turbo.vim](https://www.vim.org/scripts/script.php?script_id=1185) recreates the Turbo Pascal and Turbo C++ colors.
 - [qbcolor.vim](https://github.com/caglartoklu/qbcolor.vim) takes its look from Microsoft QuickBASIC.
 - [dosbox-vim-colorscheme](https://github.com/Evalir/dosbox-vim-colorscheme) is a broader DOS-inspired Vim theme.
-- Vim's built-in [blue colorscheme](https://github.com/vim/vim/blob/master/runtime/colors/blue.vim) uses a blue background, though it isn't specifically a DOS or IDE recreation.
+- Vim's built-in [blue colorscheme](https://github.com/vim/vim/blob/master/runtime/colors/blue.vim) also uses a deep blue background.
