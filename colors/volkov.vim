@@ -77,8 +77,9 @@ execute 'hi Operator guifg=' . s:cyan . ' guibg=NONE ctermfg=14 ctermbg=NONE cte
 execute 'hi Keyword guifg=' . s:yellow . ' guibg=NONE gui=NONE ctermfg=11 ctermbg=NONE cterm=NONE'
 execute 'hi PreProc guifg=' . s:white . ' guibg=NONE gui=bold ctermfg=15 ctermbg=NONE cterm=bold'
 execute 'hi Type guifg=' . s:brightgreen . ' guibg=NONE gui=NONE ctermfg=10 ctermbg=NONE cterm=NONE'
-execute 'hi Special guifg=' . s:brightred . ' guibg=NONE ctermfg=9 ctermbg=NONE cterm=NONE'
-execute 'hi Delimiter guifg=' . s:brightred . ' guibg=NONE gui=bold ctermfg=9 ctermbg=NONE cterm=bold'
+execute 'hi Special guifg=' . s:white . ' guibg=NONE gui=italic,underline ctermfg=15 ctermbg=NONE cterm=italic,underline'
+hi! link SpecialChar Special
+execute 'hi Delimiter guifg=' . s:teal . ' guibg=NONE gui=bold ctermfg=6 ctermbg=NONE cterm=bold'
 execute 'hi Underlined guifg=' . s:yellow . ' guibg=NONE gui=underline ctermfg=11 ctermbg=NONE cterm=underline'
 execute 'hi Error guifg=' . s:white . ' guibg=' . s:red . ' gui=bold ctermfg=15 ctermbg=1 cterm=bold'
 execute 'hi ErrorMsg guifg=' . s:white . ' guibg=' . s:red . ' gui=bold ctermfg=15 ctermbg=1 cterm=bold'
