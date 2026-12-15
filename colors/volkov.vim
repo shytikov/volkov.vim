@@ -58,10 +58,10 @@ execute 'hi Search guifg=' . s:black . ' guibg=' . s:yellow . ' ctermfg=0 ctermb
 execute 'hi IncSearch guifg=' . s:black . ' guibg=' . s:white . ' ctermfg=0 ctermbg=15 cterm=bold'
 execute 'hi CurSearch guifg=' . s:black . ' guibg=' . s:yellow . ' ctermfg=0 ctermbg=11 cterm=NONE'
 execute 'hi MatchParen guifg=' . s:yellow . ' guibg=' . s:bg . ' ctermfg=11 ctermbg=4 cterm=underline'
-execute 'hi Pmenu guifg=' . s:cyan . ' guibg=' . s:bg . ' ctermfg=14 ctermbg=4 cterm=NONE'
-execute 'hi PmenuSel guifg=' . s:black . ' guibg=' . s:teal . ' ctermfg=0 ctermbg=6 cterm=bold'
-execute 'hi PmenuSbar guifg=NONE guibg=' . s:teal . ' ctermfg=NONE ctermbg=6 cterm=NONE'
-execute 'hi PmenuThumb guifg=' . s:yellow . ' guibg=' . s:yellow . ' ctermfg=11 ctermbg=11 cterm=NONE'
+execute 'hi Pmenu guifg=' . s:black . ' guibg=' . s:teal . ' gui=NONE ctermfg=0 ctermbg=6 cterm=NONE'
+execute 'hi PmenuSel guifg=' . s:bg . ' guibg=' . s:cyan . ' gui=bold ctermfg=4 ctermbg=14 cterm=bold'
+execute 'hi PmenuSbar guifg=NONE guibg=' . s:bg . ' ctermfg=NONE ctermbg=4 cterm=NONE'
+execute 'hi PmenuThumb guifg=' . s:cyan . ' guibg=' . s:cyan . ' ctermfg=14 ctermbg=14 cterm=NONE'
 
 " Syntax colors use Volkov's cyan-on-blue base with yellow, green and red accents.
 execute 'hi Comment guifg=' . s:gray . ' guibg=NONE gui=italic ctermfg=7 ctermbg=NONE cterm=italic'
